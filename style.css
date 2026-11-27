@@ -14,6 +14,7 @@
     margin: 0;
 }
 
+/* appbar / header */
 header{
     background-color: aqua;
     padding: 15px;
@@ -27,6 +28,8 @@ nav{
     gap: 20px;
 }
 
+
+/* main content */
 main{
     background-color: aliceblue;
 }
@@ -35,6 +38,7 @@ section{
     padding: 40px;
 }
 
+/* hero */
 #hero{
     background-color: red;
     height: 100vh;
@@ -79,28 +83,68 @@ section{
     background-color: aliceblue;
     display: flex;
     padding: 10px;
+    width: 100px;
+    justify-content: center;
 }
 
+/* profile */
 #profile{
     background-color: blue;
-    height: 500px;
+    height: 50vh;
 }
 
+/* gigs */
 #gigs{
     background-color: yellow;
-    height: 500px;
+    height: 100vh;
 }
 
+/* builds */
 #builds{
     background-color: green;
-    height: 500px;
 }
 
+.card-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background-color: white;
+    gap: 20px;
+}
+
+.card{
+    background-color: red;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-cover{
+    height: 40%;
+    background-color: aqua;
+}
+
+.card-content{
+    background-color: red;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 20px;
+    flex: 1;
+}
+
+.card-button-container{
+    display: flex;
+    margin-top: auto;
+    justify-content: end;
+}
+
+/* creds */
 #creds{
     background-color: purple;
     height: 500px;
 }
 
+/* contacts */
 #contacts{
     background-color: aquamarine;
     height: 500px;
