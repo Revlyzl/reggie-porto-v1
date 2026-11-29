@@ -75,7 +75,7 @@ section{
 
 .box-button-container{
     display: flex;
-    gap: 40px;
+    gap: 20px;
     background-color: blueviolet;
 }
 
@@ -85,6 +85,7 @@ section{
     padding: 10px;
     width: 100px;
     justify-content: center;
+    border: 1px solid black;
 }
 
 /* profile */
@@ -136,14 +137,14 @@ section{
 
 .card{
     background-color: red;
-    height: 250px;
     display: flex;
     flex-direction: column;
 }
 
 .card-cover{
-    height: 40%;
+    aspect-ratio: 16 / 9;
     background-color: aqua;
+    flex-shrink: 0;
 }
 
 .card-content{
