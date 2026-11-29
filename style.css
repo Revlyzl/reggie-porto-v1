@@ -1,3 +1,15 @@
+/* ===== Color palette (white-dominant, black accents) ===== */
+:root{
+    --color-bg: #ffffff;           /* page background, pure white */
+    --color-surface: #f5f5f5;      /* cards / alternate sections */
+    --color-surface-2: #ebebeb;    /* raised elements, hover */
+    --color-border: #d4d4d4;       /* subtle lines */
+    --color-text: #0a0a0a;         /* main text, near-black */
+    --color-text-muted: #525252;   /* secondary text */
+    --color-accent: #0a0a0a;       /* black, for buttons / emphasis */
+    --color-accent-text: #ffffff;  /* text on black backgrounds */
+}
+
 *{
     margin: 0;
 }
@@ -172,4 +184,28 @@ section{
 #contacts{
     background-color: aquamarine;
     height: 500px;
+}
+
+.contacts-container{
+    padding: 20px;
+    display: flex;
+    background-color: red;
+    align-items: center;
+}
+
+.some-text{
+    flex: 1;
+}
+
+.contacts-box-container{
+    flex: 1;
+    background-color: bisque;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-box{
+    background-color: cadetblue;
+    padding: 20px;
 }
