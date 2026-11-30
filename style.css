@@ -159,7 +159,6 @@ section{
 }
 
 .card{
-    background-color: red;
     display: flex;
     flex-direction: column;
     border: 1px solid var(--color-accent);
@@ -186,9 +185,48 @@ section{
     justify-content: end;
 }
 
+/* stack */
+#stack{
+    background-color: var(--color-bg);
+}
+
+.stack-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.stack-box{
+    background-color: var(--color-card);
+    border: 1px solid var(--color-accent);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.stack-tags{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag{
+    border: 1px solid var(--color-accent);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 0.85rem;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.tag:hover{
+    background-color: var(--color-accent);
+    color: var(--color-accent-text);
+}
+
 /* creds */
 #creds{
-    background-color: var(--color-bg);
+    background-color: var(--color-surface);
 }
 
 .creds-container{
@@ -206,7 +244,7 @@ section{
 
 /* contacts */
 #contacts{
-    background-color: var(--color-surface);
+    background-color: var(--color-bg);
     height: 500px;
 }
 
