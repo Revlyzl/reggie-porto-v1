@@ -3,15 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio Reagen - v1</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Reagen Pinontoan - Portfolio</title>
+    <meta name="description" content="Reagen Gilbert Pinontoan, Junior Full-Stack Developer building Laravel web systems and Flutter apps.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- only the weights we use (was loading all 18) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="Script.js" defer></script>
 </head>
 <body>
     <header>
-        <!-- <h1>Reagen Portofolio</h1> -->
+        <a href="#hero" class="logo">Reagen<span>.</span></a>
         <nav>
             <a href="#profile">Profile</a>
             <a href="#gigs">Gigs</a>
@@ -25,216 +28,268 @@
     <main>
         <section id="hero">
             <div id="info-container">
-                <img src="assets/pfp.webp" alt="profile-picture" class="circle-img">
+                <img src="assets/pfp.webp" alt="Reagen Gilbert Pinontoan" class="circle-img">
                 <div id="main-info">
                     <div id="hero-text-container">
+                        <span class="hello">Hi, I'm</span>
                         <h1>Reagen Gilbert Pinontoan</h1>
                         <h2>Junior Full-Stack Developer (Laravel + Flutter)</h2>
-                        <p>Builds Laravel web systems and Flutter apps that operations teams use every single day</p>
+                        <p>I build Laravel web systems and Flutter apps that operations teams use every single day.</p>
                     </div>
                     <div class="box-button-container">
-                        <div class="box-button-black">
-                            Experience
-                        </div>
-        
-                        <div class="box-button-black">
-                            Contact Me
-                        </div>
+                        <a href="#gigs" class="box-button-black">Experience</a>
+                        <a href="#contacts" class="box-button-white">Contact Me</a>
                     </div>
                 </div>
             </div>
-
         </section>
 
         <section id="profile">
-            <div class="profile-box">
-                <h1>Profile</h1>
-                <p>Computer Science graduate of BINUS University (S.Kom., GPA 3.72/4.00, passed August 2026) with over one year of professional experience as an application developer across two internships. Builds web applications with Laravel (backend, database and REST API) and mobile apps with Flutter, backed by MySQL, SQLite and PostgreSQL. Has developed and maintained internal systems used every day by operational staff: quality control inspection at a food manufacturer, K3 safety inspection and tool room management at a mining contractor. Uses AI-assisted development tools (Claude, Codex, Gemini) day to day, with Git for version control.</p>
+            <div class="container profile-box">
+                <h1 class="section-title">Profile</h1>
+                <p>
+                    Computer Science graduate of <strong>BINUS University</strong> (S.Kom., GPA 3.72/4.00, passed August 2026)
+                    with over one year of professional experience as an application developer across two internships.
+                </p>
+                <p>
+                    I build web applications with <strong>Laravel</strong> (backend, database and REST API) and mobile apps with
+                    <strong>Flutter</strong>, backed by MySQL, SQLite and PostgreSQL. I've developed and maintained internal systems
+                    used every day by operational staff: quality control inspection at a food manufacturer, plus K3 safety
+                    inspection and tool room management at a mining contractor.
+                </p>
+                <p>
+                    I use AI-assisted development tools (Claude, Codex, Gemini) day to day, with Git for version control.
+                </p>
             </div>
         </section>
 
         <section id="gigs">
-            <h1>Gigs</h1>
-            <div class="info-box-container">
-                <div class="info-box">
-                    <div class="inner-box">
-                        <h3>Feb 2025 - Feb 2026</h3>
-                        <h1>PT. Mayora Indah Tbk.,</h1>
-                        <p>Application Developer (Intern), Head Office. Developed and maintained the Quality Management System, a Flutter mobile app used by food quality control personnel to carry out product inspections. Built and maintained Grafana dashboards and managed data for plants across multiple areas. Contributed to the Mayora Planogram App (Flutter), designed to work alongside an AI model that detects Mayora product placement and counts Mayora products in retail stores.</p>
+            <div class="container">
+                <h1 class="section-title">Gigs</h1>
+                <div class="info-box-container">
+                    <div class="info-box">
+                        <div class="inner-box">
+                            <div class="info-head">
+                                <div>
+                                    <h1>Stamford-CCN Indonesia</h1>
+                                    <p class="role">Software Developer (Intern) · Kuala Kencana, Timika</p>
+                                </div>
+                                <h3>Feb 2026 - May 2026</h3>
+                            </div>
+                            <ul>
+                                <li>Built the <strong>K3 Inspection System</strong>, a Laravel web application for daily K3 (occupational health and safety) inspections in Freeport contractor work areas.</li>
+                                <li>Developed the <strong>K3 Inspection Mobile App</strong> (Flutter) as the mobile companion, consuming a Laravel REST API deployed on Railway.</li>
+                                <li>Built the <strong>Tool Room Management System</strong>, a Laravel web application for managing tool room operations.</li>
+                            </ul>
+                            <div class="stack-tags">
+                                <span class="tag">Laravel</span>
+                                <span class="tag">Flutter</span>
+                                <span class="tag">REST API</span>
+                                <span class="tag">Railway</span>
+                            </div>
+                        </div>
                     </div>
-                </div>
-                <div class="info-box">
-                    <div class="inner-box">
-                        <h3>Feb 2026 - May 2026</h3>
-                        <h1>Stamford-CCN Indonesia</h1>
-                        <p>Software Developer (Intern), Kuala Kencana, Timika. Built the K3 Inspection System, a Laravel web application for daily K3 (occupational health and safety) inspections in Freeport contractor work areas. Developed the K3 Inspection Mobile App (Flutter) as the mobile companion to the web application, consuming a Laravel REST API deployed on Railway. Built the Tool Room Management System, a Laravel web application for managing tool room operations.</p>
+
+                    <div class="info-box">
+                        <div class="inner-box">
+                            <div class="info-head">
+                                <div>
+                                    <h1>PT. Mayora Indah Tbk.</h1>
+                                    <p class="role">Application Developer (Intern) · Head Office</p>
+                                </div>
+                                <h3>Feb 2025 - Feb 2026</h3>
+                            </div>
+                            <ul>
+                                <li>Developed and maintained the <strong>Quality Management System</strong>, a Flutter mobile app used by food quality control personnel to carry out product inspections.</li>
+                                <li>Built and maintained <strong>Grafana dashboards</strong> and managed data for plants across multiple areas.</li>
+                                <li>Contributed to the <strong>Mayora Planogram App</strong> (Flutter), built to work alongside an AI model that detects product placement and counts products in retail stores.</li>
+                            </ul>
+                            <div class="stack-tags">
+                                <span class="tag">Flutter</span>
+                                <span class="tag">Grafana</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
         <section id="builds">
-            <h1>Projects</h1>
-            <div class="card-container">
-                <!-- .card*3>.card-cover+.card-content -->
-                <!-- .card*3>.card-cover+.card-content>p{testx}+.card-button-container>.box-button{Check} -->
-                <div class="card">
-                    <div class="card-cover"></div>
-                    <div class="card-content">
-                        <h3>Final Thesis · Laravel</h3>
-                        <h1>PKAwebsite - Fleet Management System</h1>
-                        <p>Web-based fleet management system designed for a mining contractor.</p>
-                        
+            <div class="container">
+                <h1 class="section-title">Projects</h1>
+                <div class="card-container">
+                    <div class="card">
+                        <div class="card-cover"><span>PKA</span></div>
+                        <div class="card-content">
+                            <h3>Final Thesis · Laravel</h3>
+                            <h1>PKAwebsite - Fleet Management System</h1>
+                            <p>Web-based fleet management system designed for a mining contractor.</p>
+                        </div>
                     </div>
-                </div>
-                <div class="card">
-                    <div class="card-cover"></div>
-                    <div class="card-content">
-                        <h3>Laravel</h3>
-                        <h1>Inventory Management System</h1>
-                        <p>Full-stack web application for inventory tracking.</p>
-                        
+                    <div class="card">
+                        <div class="card-cover"><span>INV</span></div>
+                        <div class="card-content">
+                            <h3>Laravel</h3>
+                            <h1>Inventory Management System</h1>
+                            <p>Full-stack web application for inventory tracking.</p>
+                        </div>
                     </div>
-                </div>
-                <div class="card">
-                    <div class="card-cover"></div>
-                    <div class="card-content">
-                        <h3>Laravel</h3>
-                        <h1>E-Commerce Platform</h1>
-                        <p>Full-stack web application with an online shopping flow.</p>
-                        
+                    <div class="card">
+                        <div class="card-cover"><span>EC</span></div>
+                        <div class="card-content">
+                            <h3>Laravel</h3>
+                            <h1>E-Commerce Platform</h1>
+                            <p>Full-stack web application with an online shopping flow.</p>
+                        </div>
                     </div>
-                </div>
-                <div class="card">
-                    <div class="card-cover"></div>
-                    <div class="card-content">
-                        <h3>Flutter</h3>
-                        <h1>GraceLedger - Church Finance App</h1>
-                        <p>Mobile app to record faith pledges (janji iman), other income and expenses.</p>
-                        
+                    <div class="card">
+                        <div class="card-cover"><span>GL</span></div>
+                        <div class="card-content">
+                            <h3>Flutter</h3>
+                            <h1>GraceLedger - Church Finance App</h1>
+                            <p>Mobile app to record faith pledges (janji iman), other income and expenses.</p>
+                        </div>
                     </div>
-                </div>
-                <div class="card">
-                    <div class="card-cover"></div>
-                    <div class="card-content">
-                        <h3>React</h3>
-                        <h1>Cartopia</h1>
-                        <p>Front-end e-commerce application built with React.</p>
-                        
+                    <div class="card">
+                        <div class="card-cover"><span>CT</span></div>
+                        <div class="card-content">
+                            <h3>React</h3>
+                            <h1>Cartopia</h1>
+                            <p>Front-end e-commerce application built with React.</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
         <section id="stack">
-            <h1>Stack</h1>
-            <div class="stack-container">
-                <div class="stack-box">
-                    <h3>Backend</h3>
-                    <div class="stack-tags">
-                        <span class="tag">Laravel</span>
-                        <span class="tag">PHP</span>
-                        <span class="tag">REST API</span>
+            <div class="container">
+                <h1 class="section-title">Stack</h1>
+                <div class="stack-container">
+                    <div class="stack-box">
+                        <h3>Backend</h3>
+                        <div class="stack-tags">
+                            <span class="tag">Laravel</span>
+                            <span class="tag">PHP</span>
+                            <span class="tag">REST API</span>
+                        </div>
                     </div>
-                </div>
 
-                <div class="stack-box">
-                    <h3>Mobile</h3>
-                    <div class="stack-tags">
-                        <span class="tag">Flutter</span>
-                        <span class="tag">Dart</span>
+                    <div class="stack-box">
+                        <h3>Mobile</h3>
+                        <div class="stack-tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Dart</span>
+                        </div>
                     </div>
-                </div>
 
-                <div class="stack-box">
-                    <h3>Frontend</h3>
-                    <div class="stack-tags">
-                        <span class="tag">React</span>
-                        <span class="tag">HTML</span>
-                        <span class="tag">CSS</span>
-                        <span class="tag">JavaScript</span>
+                    <div class="stack-box">
+                        <h3>Frontend</h3>
+                        <div class="stack-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
                     </div>
-                </div>
 
-                <div class="stack-box">
-                    <h3>Database</h3>
-                    <div class="stack-tags">
-                        <span class="tag">MySQL</span>
-                        <span class="tag">PostgreSQL</span>
-                        <span class="tag">SQLite</span>
+                    <div class="stack-box">
+                        <h3>Database</h3>
+                        <div class="stack-tags">
+                            <span class="tag">MySQL</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">SQLite</span>
+                        </div>
                     </div>
-                </div>
 
-                <div class="stack-box">
-                    <h3>Tools</h3>
-                    <div class="stack-tags">
-                        <span class="tag">Git</span>
-                        <span class="tag">Grafana</span>
-                        <span class="tag">Railway</span>
+                    <div class="stack-box">
+                        <h3>Tools</h3>
+                        <div class="stack-tags">
+                            <span class="tag">Git</span>
+                            <span class="tag">Grafana</span>
+                            <span class="tag">Railway</span>
+                        </div>
                     </div>
-                </div>
 
-                <div class="stack-box">
-                    <h3>AI-Assisted Dev</h3>
-                    <div class="stack-tags">
-                        <span class="tag">Claude</span>
-                        <span class="tag">Codex</span>
-                        <span class="tag">Gemini</span>
+                    <div class="stack-box">
+                        <h3>AI-Assisted Dev</h3>
+                        <div class="stack-tags">
+                            <span class="tag">Claude</span>
+                            <span class="tag">Codex</span>
+                            <span class="tag">Gemini</span>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
         <section id="creds">
-            <h1>Achievements</h1>
-            <div class="creds-container">
-                <div class="creds-box">
-                    <h1>Bachelor of Computer Science</h1>
-                    <p>BINUS University, 2022 - 2026. S.Kom., GPA 3.72/4.00. Minor in Network Systems and Programming, Network Security concentration.</p>
-                </div>
+            <div class="container">
+                <h1 class="section-title">Achievements</h1>
+                <div class="creds-container">
+                    <div class="creds-box">
+                        <span class="creds-label">Education</span>
+                        <h1>Bachelor of Computer Science</h1>
+                        <p>BINUS University, 2022 - 2026. S.Kom., GPA 3.72/4.00. Minor in Network Systems and Programming, Network Security concentration.</p>
+                    </div>
 
-                <div class="creds-box">
-                    <h1>ICPC Asia Jakarta Regional</h1>
-                    <p>97th place (team), ICPC 2024.</p>
-                </div>
+                    <div class="creds-box">
+                        <span class="creds-label">Competition</span>
+                        <h1>ICPC Asia Jakarta Regional</h1>
+                        <p>97th place (team), ICPC 2024.</p>
+                    </div>
 
-                <div class="creds-box">
-                    <h1>Back-End Development</h1>
-                    <p>BNCC, High Distinction, 2023/2024.</p>
-                </div>
+                    <div class="creds-box">
+                        <span class="creds-label">Course</span>
+                        <h1>Back-End Development</h1>
+                        <p>BNCC, High Distinction, 2023/2024.</p>
+                    </div>
 
-                <div class="creds-box">
-                    <h1>Introduction to Cloud (CC0101EN)</h1>
-                    <p>IBM, Cognitive Class.</p>
+                    <div class="creds-box">
+                        <span class="creds-label">Certificate</span>
+                        <h1>Introduction to Cloud (CC0101EN)</h1>
+                        <p>IBM, Cognitive Class.</p>
+                    </div>
                 </div>
-
             </div>
         </section>
 
         <section id="contacts">
-            <div class="contacts-container">
+            <div class="container contacts-container">
                 <div class="some-text">
-                    <h2>Contact me</h2>
+                    <h1 class="section-title">Contact me</h1>
+                    <p>Open to full-time roles and freelance projects. Feel free to reach out through any of these.</p>
                 </div>
                 <div class="contacts-box-container">
-                    <div class="contact-box">
-                        <h3>Email</h3>
-                        <p>reagenpinontoan510@gmail.com</p>
-                    </div>
-                    <div class="contact-box">
-                        <h3>LinkedIn</h3>
-                        <p>linkedin.com/in/reagen-pinontoan</p>
-                    </div>
-                    <div class="contact-box">
-                        <h3>GitHub</h3>
-                        <p>github.com/Revlyzl</p>
-                    </div>
+                    <a href="mailto:reagenpinontoan510@gmail.com" class="contact-box">
+                        <div>
+                            <h3>Email</h3>
+                            <p>reagenpinontoan510@gmail.com</p>
+                        </div>
+                        <span class="arrow">&rarr;</span>
+                    </a>
+                    <a href="https://linkedin.com/in/reagen-pinontoan" target="_blank" rel="noopener" class="contact-box">
+                        <div>
+                            <h3>LinkedIn</h3>
+                            <p>linkedin.com/in/reagen-pinontoan</p>
+                        </div>
+                        <span class="arrow">&rarr;</span>
+                    </a>
+                    <a href="https://github.com/Revlyzl" target="_blank" rel="noopener" class="contact-box">
+                        <div>
+                            <h3>GitHub</h3>
+                            <p>github.com/Revlyzl</p>
+                        </div>
+                        <span class="arrow">&rarr;</span>
+                    </a>
                 </div>
-                
-
             </div>
         </section>
     </main>
-    
+
+    <footer>
+        <p>&copy; <span id="year">2026</span> Reagen Gilbert Pinontoan</p>
+        <a href="#hero">Back to top &uarr;</a>
+    </footer>
 </body>
 </html>
